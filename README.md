@@ -44,5 +44,5 @@
 ### incidents/ — 장애 회고 (사후 재구성)
 | 문서 | 사고 | 내용 |
 |---|---|---|
-| (작성 예정) 검색 커넥션 풀 고갈 | 2026-06-24 | LIKE 풀스캔 → Hikari 고갈 → dark-deploy 경로 활성화로 종결 |
-| (작성 예정) RDS gp2 IOPS 고갈 | 2026-06-29 | 오진→디스크 지문 진단→BurstBalance 0→gp3 전환 |
+| [검색 커넥션 풀 고갈](incidents/2026-06-24-search-connection-pool-exhaustion.md) | 2026-06-24 | LIKE 풀스캔 → Hikari 고갈 → dark-deploy 경로 활성화로 종결 |
+| [RDS gp2 IOPS 고갈](incidents/2026-06-29-rds-gp2-iops-exhaustion.md) | 2026-06-29 | 오진 → 디스크 지문 진단 → BurstBalance 0 확인(캡처 포함) → gp3 전환 |
