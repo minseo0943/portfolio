@@ -3,6 +3,8 @@
 - Status: Accepted (2026-05-08) → Amended (2026-05-09)
 - Owners: minseo0943
 
+> **시점 안내** — 이 문서의 `현재`, `후속`, `TBD`는 2026-05 작성 시점을 뜻합니다. 이후 구현 상태는 최신 코드와 포트폴리오 본문을 기준으로 합니다.
+
 ## Amendment 2026-05-09
 
 본 ADR은 V1=1장 + single presigned endpoint 가정으로 작성됨. 머지 직전 두 항목 변경:
@@ -117,7 +119,7 @@ S3 객체 삭제(`deleteFiles`)만 AFTER_COMMIT으로 분리.
 
 ## References
 
-- 구현 PR: (TBD)
+- 구현 상태: 적용 완료(비공개 서비스 저장소)
 - 계획 문서: `plan-comment-images.md`
 - 프론트 핸드오프: `docs/handoff/frontend-comment-images-2026-05-08.md`
 - 관련 룰: `.claude/rules/architecture.md`, `.claude/rules/api-design-openapi.md`, `.claude/rules/db-safety.md`, `.claude/rules/code-style.md`

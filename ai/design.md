@@ -1,7 +1,9 @@
 # Chatbot Quality Improvement — Design
 
 작성일: 2026-05-11
-대상: 현재 production prompt = `chat-v6.txt` + Solar Pro 3 + Solar Mini classifier(`classifier-v2.txt`)
+대상: 작성 당시 production prompt = `chat-v6.txt` + Solar Pro 3 + Solar Mini classifier(`classifier-v2.txt`)
+
+> **시점 안내** — 이 문서에서 `현재`와 `production`은 2026-05-11 작성 시점을 뜻합니다. 최신 운영 상태는 포트폴리오 본문을 기준으로 합니다.
 
 > **주의** — 로컬 워킹트리에 `chat-v8.txt`(untracked)와 `PromptLoader.java`(modified, v6→v8 switch) 변경이 있지만 committed/배포 기준은 **v6**다. chat_log의 `chat_version` 컬럼이 모든 row에서 `v6`인 것이 그 증거.
 
